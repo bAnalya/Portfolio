@@ -49,6 +49,6 @@ This portfolio is hosted via **GitHub Pages**.
 
 ### Author
 **Manal Baya**  
-Final-year Computer Engineering Student – University of Ottawa  
+Computer Engineering Graduate – University of Ottawa  
 
 © 2026 **Manal Baya**. All rights reserved.
